@@ -1,0 +1,42 @@
+
+C
+#
+__dummy"
+__dummy_idJaml_features
+î™öÉøÏÖØî™öÉøÏÖØ
+K
++
+userç”¨æˆ·å®ä½“"user_idJaml_features
+î™öÉøÏÖØî™öÉøÏÖØ1"$0e9c9ae4-cdab-4345-aa4d-acac251d8a40*ï™öÉ˜„›À2›
+Ü
+aml_user_featuresaml_featuresuser"
+age"
+
+occupation"
+country"
+avg_transaction_amount"
+total_transactions_last_30d"
+transaction_frequency"
+max_transaction_amount"
+transaction_amount_std"
+account_age_days"
+num_accounts"
+avg_account_balance"
+high_risk_country_flag"
+pep_flag"
+suspicious_activity_count"
+unusual_transaction_pattern"
+login_frequency"
+device_changes"
+
+ip_changes"
+is_aml_risk2€ç„:r	timestampZdata/aml_data.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/aml_data.parquet@b
+user_id:
+î™öÉøÏÖØï™öÉØÿİ¿
+ï²ñºØ¦À›ïú÷ÉÀ¥ÆšR 
+
+,feast.infra.online_stores.sqlite.SqliteTable"m
+KC:\svn\project\feature_store\feature_repo\feature_repo\data\online_store.dbaml_features_aml_user_featuresb	timestampZdata/aml_data.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/aml_data.parquetªaml_featuresŠ.
+
+aml_features
+î™öÉàâ£Ìî™öÉàâ£Ì
